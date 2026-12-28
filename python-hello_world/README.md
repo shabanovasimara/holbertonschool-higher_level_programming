@@ -1,2 +1,2 @@
-# Higher Level programming
-This repository contains my Python projects at Holberton School.
+# Python - Hello, World
+This project introduces Python programming, printing, strings, indexing and slicing.
