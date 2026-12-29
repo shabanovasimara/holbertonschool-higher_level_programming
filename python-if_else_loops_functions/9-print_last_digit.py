@@ -1,0 +1,11 @@
+#!/usr/bin/python3
+def print_last_digit(number):
+    last = abs(number) % 10
+    if number > 0:
+        print(last, end="")
+        return last
+    else:
+        last = -last
+        print(last, end="")
+        return last
+print(print_last_digit)
