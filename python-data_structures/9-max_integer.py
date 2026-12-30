@@ -6,4 +6,4 @@ def max_integer(my_list=[]):
     for i in my_list:
         if i > my_list[0]:
             biggest = i
-    return i
+    return biggest
