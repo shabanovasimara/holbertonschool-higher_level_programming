@@ -8,7 +8,8 @@ def roman_to_int(roman_string):
     for i in range(len(roman_string)):
         current = roman[roman_string[i]]
         if (i + 1 < len(roman_string)
-            and current < roman[roman_string[i + 1]]):
+                and current < 
+roman[roman_string[i + 1]]):
             total -= current
         else:
             total += current
